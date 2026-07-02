@@ -1,0 +1,7 @@
+User Name: ABC
+Total: 270.0
+Products Purchased: 
+Darbuka- Price:85.0 x2
+REMO-PRO-503-RIQ- Price:50.0 x2
+Payment ID: 123456789000
+Date of Payment: Tue Jul 22 12:26:05 EEST 2025
